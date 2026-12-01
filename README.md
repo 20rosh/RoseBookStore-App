@@ -21,7 +21,7 @@ RoseBookStore is a web application designed to display and manage a collection o
 - Vite
 - CSS
 - Bootstrap
-- Tailwind CSS (if used)
+- Tailwind CSS 
 
 ## 📂 Installation and Setup
 
