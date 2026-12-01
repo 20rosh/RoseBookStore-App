@@ -53,6 +53,8 @@ RoseBookStore is a web application designed to display and manage a collection o
 5. Open the local URL displayed in your terminal.
 
 ## 📸 Screenshots
+<img width="1880" height="892" alt="image" src="https://github.com/user-attachments/assets/10a1657e-955d-4586-b3d9-63b2cbe458b8" />
+<img width="1880" height="882" alt="image" src="https://github.com/user-attachments/assets/e22e0fca-9eb6-45b9-9a4b-726320308d1c" />
 
 ## 👩‍💻 Author
 
