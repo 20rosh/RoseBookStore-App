@@ -1,0 +1,67 @@
+# 📚 RoseBookStore App
+
+A responsive Book Management Application built using React, Vite, JavaScript, and CSS.
+
+## 🚀 About the Project
+
+RoseBookStore is a web application designed to display and manage a collection of books through a clean and user-friendly interface.
+
+## ✨ Features
+
+- Display a collection of books
+- Book cards with individual details
+- Responsive navigation bar
+- Search books (if implemented)
+- Add, edit and delete books (if implemented)
+- Responsive user interface
+
+## 🛠️ Technologies Used
+
+- React.js
+- JavaScript
+- Vite
+- CSS
+- Bootstrap
+- Tailwind CSS (if used)
+
+## 📂 Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/20rosh/RoseBookStore-App.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd RoseBookStore-App
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in your terminal.
+
+## 📸 Screenshots
+
+Add screenshots of your application here.
+
+## 👩‍💻 Author
+
+Roshani Singh
+
+GitHub: https://github.com/20rosh
+
+---
+
+If you like this project, consider giving it a ⭐ on GitHub!
