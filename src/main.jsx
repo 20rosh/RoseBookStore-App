@@ -3,6 +3,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import 'bootstrap/dist/css/bootstrap.min.css'
 import './index.css'
+import BookAdd from './components/BookAdd.jsx'
 import App from './App.jsx'
 import Error from './components/ErrorMain.jsx'
 import About from './components/about.jsx'
@@ -18,6 +19,11 @@ const appRouter = createBrowserRouter(
     {
       path: '/about',
       element: <About />,
+      errorElement: <Error />,
+    },
+    {
+      path: '/add-book',
+      element: <BookAdd />,
       errorElement: <Error />,
     },
   ],
