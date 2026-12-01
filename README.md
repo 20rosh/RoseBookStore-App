@@ -54,13 +54,12 @@ RoseBookStore is a web application designed to display and manage a collection o
 
 ## 📸 Screenshots
 
-Add screenshots of your application here.
-
 ## 👩‍💻 Author
 
 Roshani Singh
 
 GitHub: https://github.com/20rosh
+Project-Link :  https://20rosh.github.io/RoseBookStore-App/
 
 ---
 
