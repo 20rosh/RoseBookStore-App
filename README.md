@@ -11,8 +11,7 @@ RoseBookStore is a web application designed to display and manage a collection o
 - Display a collection of books
 - Book cards with individual details
 - Responsive navigation bar
-- Search books (if implemented)
-- Add, edit and delete books (if implemented)
+- Search books 
 - Responsive user interface
 
 ## 🛠️ Technologies Used
