@@ -1,4 +1,4 @@
-import DetailButton from "./detailbutton";
+import DetailButton from "./detailButton";
 
 function Book(props) {
   return (
