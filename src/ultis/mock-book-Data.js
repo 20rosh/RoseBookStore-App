@@ -178,7 +178,270 @@ const Books = [
     "pages": 464,
     "coverimagesrc": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1ABoHCDy_cf6uFUmwQZCQbA3wh3qbVB1yRJl9qaheW3mvRf4ipM00MucdV9xagcaIBbN0Ykh_BlWobpUtIfgn1YNnPwVx3YDs1D0neNt_kg&s=10",
     "description": "A foundational software engineering handbook filled with principles, patterns, and practices for writing readable, maintainable code."
-  }
+  },
+  {
+     "id": 21,
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "publishedDate": "10-04-1925",
+    "pages": 180,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/10590366-L.jpg",
+    "description": "A story of wealth, love, and the American Dream set on Long Island during the Roaring Twenties."
+  },
+  {
+     "id": 22,
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "publishedDate": "28-01-1813",
+    "pages": 432,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/14348537-L.jpg",
+    "description": "Elizabeth Bennet navigates issues of manners, upbringing, and marriage in early 19th-century England."
+  },
+  {
+     "id": 23,
+    "title": "The Catcher in the Rye",
+    "author": "J. D. Salinger",
+    "publishedDate": "16-07-1951",
+    "pages": 277,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/9273490-L.jpg",
+    "description": "A disillusioned teenager wanders New York City for three days after being expelled from his prep school."
+  },
+  {
+     "id": 24,
+    "title": "Brave New World",
+    "author": "Aldous Huxley",
+    "publishedDate": "01-01-1932",
+    "pages": 311,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/8231823-L.jpg",
+    "description": "A futuristic society achieves stability through genetic engineering, conditioning, and recreational drugs."
+  },
+  {
+     "id": 25,
+    "title": "The Book Thief",
+    "author": "Markus Zusak",
+    "publishedDate": "01-09-2005",
+    "pages": 552,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/15267110-L.jpg",
+    "description": "Narrated by Death, a young girl in Nazi Germany finds solace by stealing books and sharing them with others."
+  },
+  {
+     "id": 26,
+    "title": "Thinking, Fast and Slow",
+    "author": "Daniel Kahneman",
+    "publishedDate": "25-10-2011",
+    "pages": 499,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/13290711-L.jpg",
+    "description": "A Nobel laureate explains the two systems that drive the way humans think, make choices, and judge risks."
+  },
+  {
+     "id": 27,
+    "title": "The Kite Runner",
+    "author": "Khaled Hosseini",
+    "publishedDate": "29-05-2003",
+    "pages": 371,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/14846827-L.jpg",
+    "description": "A story of friendship, betrayal, and redemption set against the backdrop of a changing Afghanistan."
+  },
+  {
+     "id": 28,
+    "title": "Train to Pakistan",
+    "author": "Khushwant Singh",
+    "publishedDate": "01-01-1956",
+    "pages": 181,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/568646-L.jpg",
+    "description": "A peaceful border village is torn apart by communal violence during the 1947 Partition of India."
+  },
+  {
+     "id": 29,
+    "title": "Malgudi Days",
+    "author": "R. K. Narayan",
+    "publishedDate": "01-01-1943",
+    "pages": 264,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/7981639-L.jpg",
+    "description": "A collection of heartwarming short stories depicting everyday life in a fictional South Indian town."
+  },
+  {
+     "id": 30,
+    "title": "The Palace of Illusions",
+    "author": "Chitra Banerjee Divakaruni",
+    "publishedDate": "12-02-2008",
+    "pages": 360,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/2412074-L.jpg",
+    "description": "A retelling of the Hindu epic Mahabharata from the perspective of Draupadi, the wife of the five Pandava brothers."
+  },
+  {
+     "id": 31,
+    "title": "Fahrenheit 451",
+    "author": "Ray Bradbury",
+    "publishedDate": "19-10-1953",
+    "pages": 249,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/12993656-L.jpg",
+    "description": "In a future society where books are outlawed, a fireman whose job is to burn them begins to question his role."
+  },
+  {
+     "id": 32,
+    "title": "The Hitchhiker's Guide to the Galaxy",
+    "author": "Douglas Adams",
+    "publishedDate": "12-10-1979",
+    "pages": 224,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/12986869-L.jpg",
+    "description": "Seconds before Earth is demolished, an ordinary man is rescued by an alien friend and whisked into space."
+  },
+  {
+     "id": 33,
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoevsky",
+    "publishedDate": "01-01-1866",
+    "pages": 671,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/15183762-L.jpg",
+    "description": "A destitute former student in St. Petersburg commits a murder and struggles with overwhelming guilt and paranoia."
+  },
+  {
+     "id": 34,
+    "title": "The Shadow of the Wind",
+    "author": "Carlos Ruiz Zafón",
+    "publishedDate": "01-04-2001",
+    "pages": 487,
+    "coverimagesrc": "https://upload.wikimedia.org/wikipedia/en/8/84/TheShadowOfTheWind.jpg",
+    "description": "In post-war Barcelona, a boy discovers a mysterious book and uncovers a dark secret about its author."
+  },
+  {
+     "id": 35,
+    "title": "Meditations",
+    "author": "Marcus Aurelius",
+    "publishedDate": "01-01-180",
+    "pages": 254,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/211529-L.jpg",
+    "description": "Personal writings of the Roman Emperor offering timeless Stoic philosophy on duty, resilience, and self-control."
+  },
+  {
+     "id": 36,
+    "title": "Deep Work",
+    "author": "Cal Newport",
+    "publishedDate": "05-01-2016",
+    "pages": 296,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/7988607-L.jpg",
+    "description": "Rules for focused success in a distracted world, showing how to master hard tasks quickly and produce elite results."
+  },
+  {
+     "id": 37,
+    "title": "The Subtle Art of Not Giving a F*ck",
+    "author": "Mark Manson",
+    "publishedDate": "13-09-2016",
+    "pages": 224,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/8231990-L.jpg",
+    "description": "A counterintuitive self-help guide arguing that embracing life's limitations leads to genuine happiness."
+  },
+  {
+    "id": 38,
+    "title": "A Thousand Splendid Suns",
+    "author": "Khaled Hosseini",
+    "publishedDate": "22-05-2007",
+    "pages": 384,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/8579790-L.jpg",
+    "description": "Two Afghan women from different generations form an unbreakable bond amid decades of war and oppression."
+  },
+  {
+    "id": 39,
+    "title": "The Immortals of Meluha",
+    "author": "Amish Tripathi",
+    "publishedDate": "01-02-2010",
+    "pages": 415,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/11152324-L.jpg",
+    "description": "A Tibetan tribal leader named Shiva is brought to a near-perfect empire and hailed as their prophesied savior."
+  },
+  {
+    "id": 40,
+    "title": "Rich Dad Poor Dad",
+    "author": "Robert T. Kiyosaki",
+    "publishedDate": "01-04-1997",
+    "pages": 336,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/8315603-L.jpg",
+    "description": "Financial literacy lessons contrasting the money mindsets of the author's biological father and his best friend's father."
+  },
+  {
+    "id": 41,
+    "title": "The Martian",
+    "author": "Andy Weir",
+    "publishedDate": "11-02-2014",
+    "pages": 369,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/11447888-L.jpg",
+    "description": "Stranded alone on Mars after a dust storm, an astronaut uses ingenuity and science to survive until rescue."
+  },
+  {
+    "id": 42,
+    "title": "Life of Pi",
+    "author": "Yann Martel",
+    "publishedDate": "11-09-2001",
+    "pages": 319,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/12840573-L.jpg",
+    "description": "After a shipwreck, an Indian boy survives 227 days adrift in the Pacific Ocean on a lifeboat with a Bengal tiger."
+  },
+  {
+    "id": 43,
+    "title": "Norwegian Wood",
+    "author": "Haruki Murakami",
+    "publishedDate": "04-09-1987",
+    "pages": 296,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/2237620-L.jpg",
+    "description": "A nostalgic story of loss, sexuality, and coming of age set in 1960s Tokyo."
+  },
+  {
+    "id": 44,
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "publishedDate": "17-08-1945",
+    "pages": 112,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/11261770-L.jpg",
+    "description": "A satirical allegory in which farm animals overthrow their human owner, only to face a new tyranny."
+  },
+  {
+    "id": 45,
+    "title": "The Da Vinci Code",
+    "author": "Dan Brown",
+    "publishedDate": "18-03-2003",
+    "pages": 489,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/9255229-L.jpg",
+    "description": "A symbologist and a cryptologist unravel a trail of clues hidden in Leonardo da Vinci's works after a Louvre murder."
+  },
+  {
+    "id": 46,
+    "title": "Ikigai",
+    "author": "Héctor García & Francesc Miralles",
+    "publishedDate": "29-08-2017",
+    "pages": 208,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/11300391-L.jpg",
+    "description": "Insights from Okinawa's centenarians on finding purpose, joy, and longevity in everyday life."
+  },
+  {
+    "id": 47,
+    "title": "The Namesake",
+    "author": "Jhumpa Lahiri",
+    "publishedDate": "01-09-2003",
+    "pages": 291,
+    "coverimagesrc": "https://upload.wikimedia.org/wikipedia/en/4/4b/The_Namesake.gif",
+    "description": "A young man born to Bengali immigrants in America struggles with his unusual name and cultural identity."
+  },
+  {
+    "id": 48,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "publishedDate": "01-08-2008",
+    "pages": 464,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/8065615-L.jpg",
+    "description": "A software engineering handbook detailing principles and best practices for writing readable, maintainable code."
+  },
+  {
+    "id": 49,
+    "title": "Zero to One",
+    "author": "Peter Thiel",
+    "publishedDate": "16-09-2014",
+    "pages": 224,
+    "coverimagesrc": "https://covers.openlibrary.org/b/id/9002334-L.jpg",
+    "description": "Notes on startups and how to build companies that create entirely new things rather than copying existing ones."
+  },
+  
+
 ]
 
 

@@ -8,7 +8,7 @@ import 'bootstrap/dist/css/bootstrap.min.css';
 
 function Header() {
   const navLinks = [
-    { label: 'Books', to: '/books' },
+    { label: 'Books', to: '/' },
     { label: 'Add Book', to: '/add-book' },
     { label: 'About', to: '/about' },
   ];

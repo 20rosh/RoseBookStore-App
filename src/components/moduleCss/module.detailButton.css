@@ -1,0 +1,28 @@
+.detail-button {
+  display: inline-flex;
+  min-height: 42px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 14px;
+  padding: 9px 16px;
+  border-radius: 10px;
+  background: #4338ca;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.detail-button:hover {
+  background: #312e81;
+  color: #fff;
+}
+
+.detail-button:active {
+  transform: translateY(1px);
+}
+
+.detail-button:focus-visible {
+  outline: 3px solid #a5b4fc;
+  outline-offset: 3px;
+}

@@ -1,10 +1,11 @@
 import BookList from './components/BookList'
-import Books from './ultis/mock-book-Data'
 import { useState } from 'react'
 import Header from './components/Header'
 import SearchBook from './components/searchBook'
+import { useBooks } from './context/BooksContext'
 
 function App() {
+  const { books } = useBooks();
   const [matchedBooks, setMatchedBooks] = useState([]);
   const [hasSearched, setHasSearched] = useState(false);
 
@@ -24,7 +25,7 @@ function App() {
       <main className="app-shell">
         <h1 className="page-title">Book List</h1>
         <SearchBook
-          books={Books}
+          books={books}
           onSearch={handleSearch}
           onClear={handleClearSearch}
         />
@@ -39,10 +40,11 @@ function App() {
           </div>
         )}
         <BookList
-          books={Books}
+          books={books}
           matchedBooks={matchedBooks}
           hasSearched={hasSearched}
         />
+       
       </main>
     </>
   )
