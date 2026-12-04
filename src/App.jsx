@@ -1,6 +1,5 @@
 import BookList from './components/BookList'
 import { useState } from 'react'
-import Header from './components/Header'
 import SearchBook from './components/searchBook'
 import { useBooks } from './context/BooksContext'
 
@@ -20,8 +19,6 @@ function App() {
   }
 
   return (
-    <>
-      <Header />
       <main className="app-shell">
         <h1 className="page-title">Book List</h1>
         <SearchBook
@@ -46,7 +43,6 @@ function App() {
         />
        
       </main>
-    </>
   )
 }
 

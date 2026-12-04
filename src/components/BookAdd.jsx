@@ -1,7 +1,6 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { useBooks } from "../context/BooksContext";
-import Header from "./Header";
 
 function BookAdd() {
   const { addBook } = useBooks();
@@ -37,7 +36,6 @@ function BookAdd() {
 
   return (
     <>
-      <Header />
       <main className="book-add-page">
         <h1 className="page-title">Add a Book</h1>
         <form className="book-add-form" onSubmit={handleSubmit}>
